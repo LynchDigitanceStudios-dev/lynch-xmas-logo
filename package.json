@@ -1,0 +1,12 @@
+{
+  "name": "lynch-xmas-logo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Christmas 2026 variant of the Lynch Digitance Studios logo — Santa hat overlay pack",
+  "scripts": {
+    "export": "node _export.js"
+  },
+  "dependencies": {
+    "png-js": "^1.1.0"
+  }
+}
